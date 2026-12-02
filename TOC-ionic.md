@@ -37,7 +37,7 @@ Since we use Ionic with Angular, and Angular uses TypeScript, there is also a pr
 | `KilometerUmrechnung` | [Link](https://github.com/MDecker-MobileComputing/Ionic_KilometerUmrechnung) | Transition to another page |
 | `KitchenTimer` | [Link](https://github.com/MDecker-MobileComputing/Ionic_KitchenTimer) | Küchen-Timer zur Demonstration [Capacitor-Plugin für lokale Benachrichtigungen](https://capacitorjs.com/docs/apis/local-notifications) |
 | `Landeshauptstaedte` | [Link](https://github.com/MDecker-MobileComputing/Ionic_Landeshauptstaedte) | Demo für Einbettung von *Google Maps* mit Capacitor-Plugin |
-| `ListenDemo` | [Link](https://github.com/MDecker-MobileComputing/Ionic_ListenDemo) | Listen |
+| `ListenDemo` | [Link](https://github.com/MDecker-MobileComputing/Ionic_ListenDemo) | Daten in Listen darstellen |
 | `Lottozahlen` | [Link](https://github.com/MDecker-MobileComputing/Ionic_Lottozahlen) | Tipp für deutsches Zahlenlotto "6 aus 49" erzeugen, als Demo für *Progressive Web-Apps (PWA)* |
 | `NotifikationenDemo` | [Link](https://github.com/MDecker-MobileComputing/Ionic_NotifikationenDemo) | Demo für [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging?hl=de) |
 | `Notizen` | [Link](https://github.com/MDecker-MobileComputing/Ionic_Notizen) | Notizen-App mit Firebase-Backend |
