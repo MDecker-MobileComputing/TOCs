@@ -39,7 +39,6 @@ Since we use Ionic with Angular, and Angular uses TypeScript, there is also a pr
 | `Landeshauptstaedte` | [Link](https://github.com/MDecker-MobileComputing/Ionic_Landeshauptstaedte) | Demo für Einbettung von *Google Maps* mit Capacitor-Plugin |
 | `ListenDemo` | [Link](https://github.com/MDecker-MobileComputing/Ionic_ListenDemo) | Listen |
 | `Lottozahlen` | [Link](https://github.com/MDecker-MobileComputing/Ionic_Lottozahlen) | Tipp für deutsches Zahlenlotto "6 aus 49" erzeugen, als Demo für *Progressive Web-Apps (PWA)* |
-| `MenueDemo` | [Link](https://github.com/MDecker-MobileComputing/Ionic_MenueDemo) | "Hamburger Menu" for navigation in app |
 | `NotifikationenDemo` | [Link](https://github.com/MDecker-MobileComputing/Ionic_NotifikationenDemo) | Demo für [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging?hl=de) |
 | `Notizen` | [Link](https://github.com/MDecker-MobileComputing/Ionic_Notizen) | Notizen-App mit Firebase-Backend |
 | `PegSolitaire` | [Link](https://github.com/MDecker-MobileComputing/Ionic_PegSolitaire) | Brettspiel [Steckhalma](https://en.wikipedia.org/wiki/Peg_solitaire) mit Grid Layout |
@@ -47,6 +46,7 @@ Since we use Ionic with Angular, and Angular uses TypeScript, there is also a pr
 | `PluginDemo` | [Link](https://github.com/MDecker-MobileComputing/Ionic_PluginDemo) | App zeigt die Verwendung mehrerer [Capacitor-Plugins](https://capacitorjs.com/docs/plugins) |
 | `ReorderDemo` | [Link](https://github.com/MDecker-MobileComputing/Ionic_Reorder) | Verwendung von [Reorder](https://ionicframework.com/docs/api/reorder)-Element | 
 | `SchlagzeileVonWebApi` | [Link](https://github.com/MDecker-MobileComputing/Ionic_SchlagzeileVonWebAPI) | Demo für Abruf von Daten von einer Web/REST-API |
+| `SideMenuDemo` | https://github.com/MDecker-MobileComputing/Ionic_SideMenuDemo | Navigation über Seitenleiste, die ggf. über "Hamburger"-Icon eingeblendet wird |
 | `StringVergleich` | [Link](https://github.com/MDecker-MobileComputing/Ionic_StringVergleich) | App vergleicht die Länge von zwei Strings, als Vorlage für Übungsaufgabe |
 | `TierheimTiere` | [Link](https://github.com/MDecker-MobileComputing/Ionic_Tierheimtiere) | Verwendung von [Tab-Navigation](https://ionicframework.com/docs/api/tabs) |
 | `Supabase_Schimpfmeister` | [Link](https://github.com/MDecker-MobileComputing/Ionic_Supabase_Schimpfmeister) | Vom Schimpfolino-Algorithmus zufällig erzeugte Schimpfwörter von einer auf Supabase gehosteten *Edge Function* abrufen |
